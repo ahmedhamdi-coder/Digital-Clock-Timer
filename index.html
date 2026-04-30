@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyberpunk Timepiece</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Canvas for Neon Particles -->
+    <canvas id="particles-bg"></canvas>
+    
+    <div class="app-container">
+
+        <div class="glass-box">
+
+            <header class="controls-top">
+            <div class="mode-switch">
+                <button id="mode-clock" class="cyber-tab active">CLOCK</button>
+                <button id="mode-timer" class="cyber-tab">TIMER</button>
+            </div>
+        </header>
+
+        <main class="content-area">
+
+            <section id="clock-view" class="view-section active">
+                <div class="time-display glow-text">
+                    <span id="hours">00</span><span class="colon">:</span><span id="minutes">00</span><span class="colon">:</span><span id="seconds">00</span>
+                    <span id="ampm" class="ampm">AM</span>
+                </div>
+                <div id="date-display" class="date-display">YYYY-MM-DD</div>
+            </section>
+
+
+            <section id="timer-view" class="view-section">
+                <div class="timer-display glow-text" style="margin-bottom: 30px;">
+                    <span id="t-hours">00</span><span class="colon">:</span><span id="t-minutes">00</span><span class="colon">:</span><span id="t-seconds">00</span>
+                </div>
+
+                <div class="timer-controls">
+                    <button id="btn-start" class="cyber-btn primary">START</button>
+                    <button id="btn-stop" class="cyber-btn secondary">STOP</button>
+                    <button id="btn-reset" class="cyber-btn danger">RESET</button>
+                </div>
+            </section>
+        </main>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
